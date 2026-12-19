@@ -1,7 +1,6 @@
 # Bundler cache
 .bundle
 vendor
-Gemfile.lock
 
 # Jekyll cache
 .jekyll-cache
@@ -41,3 +40,6 @@ assets/projektmanagement/encoway-Etikette für digitale Kommunikation.pdf
 assets/projektmanagement/encoway-Leitlinien für gute interne Kommunikation.pdf
 assets/projektmanagement/encoway-Übersicht der Kommunikationskanäle mit Benutzungshinweisen.pdf
 assets/softwareentwicklung/2024-02-28 Wenn SWE Kuchen backen wäre.pptx
+
+# macOS
+.DS_Store
