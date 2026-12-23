@@ -27,12 +27,15 @@ GEM
       logger
     eventmachine (1.2.7)
     ffi (1.17.4-arm64-darwin)
+    ffi (1.17.4-x86_64-linux-gnu)
     fiber-annotation (0.2.0)
     fiber-local (1.1.0)
       fiber-storage
     fiber-storage (1.0.1)
     forwardable-extended (2.6.0)
     google-protobuf (4.37.1-arm64-darwin)
+      rake (~> 13.3)
+    google-protobuf (4.37.1-x86_64-linux-gnu)
       rake (~> 13.3)
     hashery (2.2.2)
     html-proofer (5.2.3)
@@ -102,6 +105,8 @@ GEM
     mercenary (0.4.0)
     nokogiri (1.19.7-arm64-darwin)
       racc (~> 1.4)
+    nokogiri (1.19.7-x86_64-linux-gnu)
+      racc (~> 1.4)
     pathutil (0.16.2)
       forwardable-extended (~> 2.6)
     pdf-reader (2.16.0)
@@ -121,6 +126,8 @@ GEM
     safe_yaml (1.0.5)
     sass-embedded (1.109.0-arm64-darwin)
       google-protobuf (~> 4.31)
+    sass-embedded (1.109.0-x86_64-linux-gnu)
+      google-protobuf (~> 4.31)
     terminal-table (3.0.2)
       unicode-display_width (>= 1.1.1, < 3)
     ttfunk (1.8.0)
@@ -134,6 +141,7 @@ GEM
 
 PLATFORMS
   arm64-darwin
+  x86_64-linux
 
 DEPENDENCIES
   html-proofer (~> 5.0)
