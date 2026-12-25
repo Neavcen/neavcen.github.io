@@ -9,6 +9,11 @@ on:
       - README.md
       - LICENSE
 
+  # Veröffentlicht den Beitrag vom 03.01.2027 (06:17 Uhr deutscher Zeit).
+  # Der 04. und 05.01. dienen als Reserve, falls GitHub einen Lauf auslässt.
+  schedule:
+    - cron: "17 5 3-5 1 *"
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 

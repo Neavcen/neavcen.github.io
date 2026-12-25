@@ -1,6 +1,6 @@
 ---
 layout: post
-title: So startest du ein Projekt richtig 
+title: So startest du ein Projekt richtig
 description: Zum Start eines Projekts werden die Weichen für dessen Verlauf und Abschluss gestellt. Was gibt es zu beachten? Welche Fallstricke solltest du vermeiden? Ich teile hier meine Erfahrungen.
 image:
   path: "/assets/projektmanagement/projektstart.png"
@@ -17,8 +17,9 @@ tags:
 - Risikomanagement
 - Erwartungsmanagement
 - Projektplanung
-date: 2025-09-25 20:54 +0100
+date: 2026-12-25 21:00 +0100
 ---
+{% assign mehrwerte = site.posts | where: "slug", "mehrwerte-in-kundenprojekten-messbar-und-transparent-machen" | first %}
 ## Einleitung
 Was ist ein Projekt und warum scheitern eigentlich so viele Projekte? 
 
@@ -32,7 +33,7 @@ Ich möchte mich in diesem Beitrag mit dem Projektstart beschäftigen und welche
 ## Motivation
 Die Quote des Scheiterns von IT-Projekten variiert je nach Studie und Definition. Grundsätzlich kann man von etwa 50% und mehr Projekten ausgehen, die es nicht in Time, Scope oder Budget ins Ziel schaffen.[^handelsblatt] Lass dir diese Zahl mal auf der Zunge zergehen. Das sind keine rosigen Aussichten, wenn du selbst Projektmanager:in und für Projekte verantwortlich bist.
 
-Und selbst wer in Time, Scope und Budget landet, ist nicht automatisch erfolgreich. Am Ende zählt, ob das Projekt die angestrebten Mehrwerte erzielt. Dazu habe ich einen eigenen Beitrag geschrieben: [Mehrwerte in Kundenprojekten identifizieren, messbar und transparent machen](/posts/mehrwerte-in-kundenprojekten-messbar-und-transparent-machen/).
+Und selbst wer in Time, Scope und Budget landet, ist nicht automatisch erfolgreich. Am Ende zählt, ob das Projekt die angestrebten Mehrwerte erzielt. Dazu habe ich einen eigenen Beitrag geschrieben: {% if mehrwerte %}[Mehrwerte in Kundenprojekten identifizieren, messbar und transparent machen](/posts/mehrwerte-in-kundenprojekten-messbar-und-transparent-machen/){% else %}"Mehrwerte in Kundenprojekten identifizieren, messbar und transparent machen" (erscheint am 03.01.2027){% endif %}.
 
 Du und ich wollen sicherlich zu den 50% gehören, die ihre Projekte erfolgreich ins Ziel bringen. Die gute Nachricht ist, du hast einen wesentlichen Einfluss darauf, wie dein Projekt läuft und wie erfolgreich es ist. Na, verspürst du schon den Leistungsdruck? Dann lass uns mal schauen, wie wir den Druck und die aufkommende Panik durch ein strukturiertes Vorgehen eindämmen können.
 
@@ -75,7 +76,7 @@ Ein Projekt ohne klares Ziel ist wie eine Reise ohne Ziel: Du bist zwar unterweg
 
 Ein klares Ziel löst Fragezeichen in den Köpfen der Beteiligten auf und schafft intrinsische Motivation, weil klar ist, wofür ihr das macht. Kläre außerdem, wer der Projektsponsor ist und woran er oder sie den Projekterfolg misst.
 
-> Wie du Ziele und Mehrwerte konkret herausarbeitest, mit Kennzahlen hinterlegst und über die Projektlaufzeit transparent hältst, beschreibe ich ausführlich im Beitrag [Mehrwerte in Kundenprojekten identifizieren, messbar und transparent machen](/posts/mehrwerte-in-kundenprojekten-messbar-und-transparent-machen/).
+> Wie du Ziele und Mehrwerte konkret herausarbeitest, mit Kennzahlen hinterlegst und über die Projektlaufzeit transparent hältst, beschreibe ich ausführlich im Beitrag {% if mehrwerte %}[Mehrwerte in Kundenprojekten identifizieren, messbar und transparent machen](/posts/mehrwerte-in-kundenprojekten-messbar-und-transparent-machen/){% else %}"Mehrwerte in Kundenprojekten identifizieren, messbar und transparent machen" (erscheint am 03.01.2027){% endif %}.
 {: .prompt-tip }
 
 ### Hol das gesamte Team ab und manage die Erwartungen
@@ -150,8 +151,6 @@ Der Projektstart entscheidet maßgeblich darüber, ob dein Projekt erfolgreich w
 8. **Stelle einen Projektplan** mit klaren Meilensteinen auf.
 
 Das klingt nach viel Aufwand, bevor die eigentliche Arbeit beginnt. Ist es auch. Aber jede Stunde, die du am Anfang investierst, sparst du dir später mehrfach, wenn Missverständnisse, falsche Erwartungen oder fehlende Zugänge das Projekt ausbremsen.
-
-Was ist dir beim Projektstart besonders wichtig? Schreib mir gerne eine E-Mail dazu.
 
 ## Quellen
 [^handelsblatt]: [Handelsblatt: Erfolgsfaktoren und Fallstricke von IT-Projekten](https://live.handelsblatt.com/erfolgsfaktoren-und-fallstricke-von-it-projekten/)
