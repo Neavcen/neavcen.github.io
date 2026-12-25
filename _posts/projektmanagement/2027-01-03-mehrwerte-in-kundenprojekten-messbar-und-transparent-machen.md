@@ -18,7 +18,7 @@ tags:
 date: 2027-01-03 06:00 +0100
 ---
 ## Einleitung
-Viele Unternehmen sind aktuell im Sparmodus. Budgets werden gekürzt, Projekte verschoben und jede Investition wird zweimal hinterfragt. Das spüren ich im beruflichen Alltag ebenfalls. Gleichzeitig beobachte ich etwas Interessantes: Investitionsbereitschaft ist dennoch durchaus vorhanden. Und zwar immer dort, wo die Mehrwerte klar sind und der Nutzen erkennbar größer ist als die Investition.
+Viele Unternehmen sind aktuell im Sparmodus. Budgets werden gekürzt, Projekte verschoben und jede Investition wird zweimal hinterfragt. Das spüre ich im beruflichen Alltag ebenfalls. Gleichzeitig beobachte ich etwas Interessantes: Investitionsbereitschaft ist dennoch durchaus vorhanden. Und zwar immer dort, wo die Mehrwerte klar sind und der Nutzen erkennbar größer ist als die Investition.
 
 ***Nicht das Projekt wird gekauft, sondern der Mehrwert, den es stiftet.***
 
