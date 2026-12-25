@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Website mit Wordpress erstellen
-description: Ich habe meine erste Website mit Wordpress erstellt. Mein Fazit: Einfacher als man denkt. Du musst nur anfangen!
+description: "Ich habe meine erste Website mit Wordpress erstellt. Mein Fazit: Einfacher als man denkt. Du musst nur anfangen!"
 image:
   path: "/assets/projektmanagement/projektstart.png"
   alt: "Titelbild generiert mit KI"
@@ -19,7 +19,7 @@ Im Rahmen meiner ehrenamtlichen Tätigkeit beim Verein ***Wir für Reppenstedt e
 Da ich im Rahmen zweier temporärer Ehrenämter bereits mit Wordpress in Kontakt gekommen bin (1: Weiterentwicklung bestehender Website, 2: Migration auf neues Theme) und die meisten Websiten auf der Welt (ca. 43%) damit erstellt sind, fiel meine Wahl sehr schnell darauf [^wp-statistiken].
 
 ## Motivation
-Im Rahmen dieses Blogs habe ich mich initial damit auseinandergesetzt, wie man eine Website erstellen kann. Siehe dazu meinen Beitrag: [Ich habe meine erste eigene Website!]({% post_url 2023-04-07-erste-website %}). Damals war meine Motivation ein bisschen mehr die Zusammenhänge von Software zu verstehen.
+Im Rahmen dieses Blogs habe ich mich initial damit auseinandergesetzt, wie man eine Website erstellen kann. Siehe dazu meinen Beitrag: [Ich habe meine erste eigene Website!]({% post_url Softwareentwicklung/2023-04-07-erste-website %}). Damals war meine Motivation ein bisschen mehr die Zusammenhänge von Software zu verstehen.
 
 Für einen Verein, wo die Pflege der Website auf mehrere Schultern verteilt werden soll und es eine gewisse Fluktuation gibt, waren die Ansprüche jedoch andere. Wichtig war mir, dass die Website einfach wartbar ist und Änderungen eingepflegt werden können. Durch die visuellen Editoren in Wordpress ist dies sehr leichtgewichtig möglich. Zudem bieten die unzähligen Plugins viele Erweiterungsmöglichkeiten, die tendenziell spannend für die Vereinsarbeit sein können.
 
